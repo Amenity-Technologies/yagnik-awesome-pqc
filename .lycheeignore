@@ -1,0 +1,7 @@
+# Sites that block automated link checkers
+https://www\.nsa\.gov/.*
+https://media\.defense\.gov/.*
+https://www\.gao\.gov/.*
+https://www\.mastercard\.com/.*
+https://www\.cyber\.gov\.au/.*
+https://www\.5gamericas\.org/.*
