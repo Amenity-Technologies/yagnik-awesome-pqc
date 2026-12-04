@@ -53,7 +53,7 @@ Who supports post-quantum cryptography today, and where. Focus: **key exchange**
 ## Cloud and CDN
 | Provider | Highlights | Source |
 |---|---|---|
-| Cloudflare | PQ by default to visitors and origins; PQ authentication to origins; Zero Trust / SASE and IPsec; Workers ML-KEM and ML-DSA; PQ DNSSEC; Geo Key Manager; target 2029 for full PQ | [Roadmap](https://blog.cloudflare.com/post-quantum-roadmap/), [Workers](https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support/) |
+| Cloudflare | PQ by default to visitors and origins; PQ authentication to origins; Zero Trust / SASE and IPsec; Workers ML-KEM and ML-DSA; PQ DNSSEC; Geo Key Manager; fully post-quantum target moved from 2029 to **2027** (Dec 3, 2026) | [Roadmap](https://blog.cloudflare.com/post-quantum-roadmap/), [Dec 3 update](https://blog.cloudflare.com/pq-is-still-safe/), [Workers](https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support/) |
 | AWS | KMS supports ML-KEM (Oct 2026) and ML-DSA; hybrid PQ TLS on a growing set of service endpoints (s2n-tls); AWS-LC | [KMS ML-KEM](https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/), [Migration plan](https://aws.amazon.com/blogs/security/aws-post-quantum-cryptography-migration-plan/) |
 | Google Cloud | PQC roadmap; quantum-safe signatures in Cloud KMS | [Roadmap](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap/) |
 | Microsoft Azure | App Service and Functions TLS readiness for PQC; Windows and SymCrypt PQC | [App Service](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html) |

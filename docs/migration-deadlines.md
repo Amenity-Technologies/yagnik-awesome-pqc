@@ -39,9 +39,10 @@ CNSA 2.0 algorithms: **ML-KEM-1024**, **ML-DSA-87**, **LMS / XMSS** (firmware an
 ## Industry targets
 | Company | Target | Source |
 |---|---|---|
-| Cloudflare | **2029**: full post-quantum security, including authentication | [Cloudflare roadmap](https://blog.cloudflare.com/post-quantum-roadmap/) |
+| Cloudflare | **2027**: fully post-quantum, including authentication (accelerated from 2029 on Dec 3, 2026) | [Dec 3 update](https://blog.cloudflare.com/pq-is-still-safe/), [Apr 2026 roadmap](https://blog.cloudflare.com/post-quantum-roadmap/) |
 | Google | Urges completing migration on an accelerated timeline | [Quantum frontiers may be closer than they appear](https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/), [Google Cloud PQC roadmap](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap/) |
 | Microsoft | Early adoption by 2029 and full transition by 2033 (Aug 2025 plan), later accelerated | [Aug 2025](https://www.microsoft.com/en-us/security/blog/2025/08/20/quantum-safe-security-progress-towards-next-generation-cryptography/), [Jun 2026 update](https://www.microsoft.com/en-us/security/blog/2026/06/30/microsoft-advances-quantum-safe-security-as-the-risk-timeline-shifts/) |
+| IBM | Resilience against the most relevant quantum risks by 2029 | [IBM Research](https://research.ibm.com/blog/anthropic-pqc-security) |
 | AWS | Published phased migration plan | [AWS PQC migration plan](https://aws.amazon.com/blogs/security/aws-post-quantum-cryptography-migration-plan/) |
 | Chrome (Web PKI) | Public Merkle Tree Certificates Q1 2027; Quantum-resistant Root Store Q3 2027 | [Chrome](https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/) |
 

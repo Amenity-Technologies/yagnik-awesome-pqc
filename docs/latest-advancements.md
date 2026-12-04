@@ -13,9 +13,11 @@ A month-by-month record of what changed in post-quantum cryptography: standards,
 ### December 2026
 | Date | Type | What happened |
 |---|---|---|
+| Dec 3 | DEP | **Cloudflare moves its "fully post-quantum" target from 2029 to 2027**, based on its own risk analysis and the NSA's joint statement. [Update note](https://blog.cloudflare.com/pq-is-still-safe/) |
+| Dec 2 | POL | Joint statement from ONCD, NSA and CISA on recent cryptographic advances. [Statement](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/) |
 | Dec 2 | POL | **NSA Cybersecurity Advisory: *Immediate Actions to Push Toward Post-Quantum*.** Owners, operators and vendors of National Security Systems should accelerate the CNSA 2.0 transition: prioritize TLS and certificates, inventory quantum-vulnerable dependencies, triage systems that can't be upgraded, and add live detection of remaining weak cryptography. Framed as part of the effort under EO 14412. [Press release](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) · [Advisory PDF](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) |
 | Dec 1 | RES/DEP | **Cloudflare: "Post-quantum cryptography is still safe."** The Anthropic lattice result is "galactic" at deployed parameters, and ML-KEM deployments need no change. About 73% of human traffic to Cloudflare is post-quantum encrypted. [Post](https://blog.cloudflare.com/pq-is-still-safe/) |
-| Dec 1 | RES | Independent analyses of the Anthropic papers from IBM Research and MIT Technology Review. [IBM](https://research.ibm.com/blog/anthropic-pqc-security) · [MIT TR](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) |
+| Dec 1 | RES | Independent analyses of the Anthropic papers. IBM Research (Vadim Lyubashevsky): even 2¹⁰⁰⁰ quantum operations fall well short of attacking the lowest ML-KEM and ML-DSA levels. Also MIT Technology Review. [IBM](https://research.ibm.com/blog/anthropic-pqc-security) · [MIT TR](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) |
 | Dec 1–3 | — | PKI Consortium PQC Conference, Amsterdam (hybrid). [Event](https://pkic.org/events/2026/pqc-conference-amsterdam-nl/) |
 
 ### November 2026
